@@ -38,7 +38,8 @@
 - 1、打开sourceTree --> 工具菜单 --> 创建或者导入SSH密钥 --> Generate(生成公钥和私钥) --> 保存公钥私钥到文件夹ssh(自定义Save Public key --> Save private key（保存后缀为.ppk）)
 - 2、打开登录git服务器地址 --> 用户设置 --> SSH密钥 --> 增加密钥（将公钥添加到此处）
 - 3、右键Pageant(安装sourceTree的时候自动带有的)views keys --> 添加私钥
-- 4、可以愉快得获取和推送代码啦
+- 4、sourceTree --> 设置菜单 --> 编辑url地址（将git服务器上项目的ssh的url复制到此处，如：`ssh://git@47.107.153.204:MediGrab/MediGrab_H5.git` ）
+- 5、可以愉快得获取和推送代码啦
 
 
 
