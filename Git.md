@@ -34,9 +34,11 @@
 - 9、**git reset --hard （需要回归的版本的哈希值的前六位）**：回退到某个版本。
 - 10、**git help**：可以打印出所有命令。
 
-
-
-
+### 四、sourceTree使用
+- 1、打开sourceTree --> 工具菜单 --> 创建或者导入SSH密钥 --> Generate(生成公钥和私钥) --> 保存公钥私钥到文件夹ssh(自定义Save Public key --> Save private key（保存后缀为.ppk）)
+- 2、打开登录git服务器地址 --> 用户设置 --> SSH密钥 --> 增加密钥（将公钥添加到此处）
+- 3、右键Pageant(安装sourceTree的时候自动带有的)views keys --> 添加私钥
+- 4、可以愉快得获取和推送代码啦
 
 
 
